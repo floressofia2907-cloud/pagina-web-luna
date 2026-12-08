@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#f8e8ed" name="theme-color"/>
+<meta content="Luna Beauty: maquillaje, cuidado facial y accesorios para realzar tu belleza y expresar tu esencia." name="description"/>
+<title>Luna Beauty | Belleza que refleja tu esencia</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="estilo.css" rel="stylesheet"/>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script defer="" src="funciones.js"></script>
+</head>
+<body>
+<a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+<header class="cabecera" id="inicio">
+<div class="barra-superior"><span>Un pequeño detalle, un gran momento para ti ♡</span></div>
+<div class="contenedor encabezado">
+<a aria-label="Luna Beauty, inicio" class="marca" href="#inicio">
+<img alt="Logotipo de Luna Beauty" class="logo-cabecera" onerror="this.style.display='none'" src="https://i.pinimg.com/736x/3f/13/0c/3f130c181f44833bd61f77434a6dba76.jpg"/>
+<span><strong>Luna Beauty</strong><small>BELLEZA QUE REFLEJA TU ESENCIA</small></span>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-toggle" type="button"><i data-lucide="menu"></i></button>
+<nav aria-label="Navegación principal" class="menu-principal" id="menu-principal">
+<a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+<a class="enlace-carrito" href="#productos"><i data-lucide="shopping-bag"></i> Bolsa <span aria-live="polite" id="contador-carrito">0</span></a>
+</nav>
+</div>
+</header>
+<main id="contenido">
+<section aria-labelledby="titulo-hero" class="hero contenedor">
+<div class="hero-texto">
+<span class="eyebrow"><span></span> TU RITUAL, TU MOMENTO</span>
+<h1 id="titulo-hero">Tu belleza,<br/><em>tu manera</em> de brillar.</h1>
+<p>Pequeños favoritos que te recuerdan que cuidarte también es una forma de quererte.</p>
+<div class="hero-acciones"><a class="boton boton-oscuro" href="#productos">Descubrir productos <i data-lucide="arrow-up-right"></i></a><a class="enlace-sutil" href="#nosotros">Conoce nuestra historia</a></div>
+<div class="hero-nota"><span class="estrellitas">✳ ✳ ✳</span><span>Detalles bonitos para tu rutina diaria</span></div>
+</div>
+<div class="hero-visual">
+<div class="hero-foto"><img alt="Selección delicada de productos de belleza" onerror="this.parentElement.classList.add('sin-imagen');this.remove()" src="https://i.pinimg.com/1200x/df/e5/af/dfe5af3ef4ace5f0c1a44d6300fe689b.jpg"/></div>
+<div class="sello-flotante"><span>LOVE YOUR</span><strong>glow</strong><span>EVERY DAY ♡</span></div>
+<span class="hero-decor decor-uno">✧</span><span class="hero-decor decor-dos">♡</span>
+</div>
+</section>
+<section aria-label="Beneficios de Luna Beauty" class="franja-beneficios"><div class="contenedor beneficios-grid"><span><i data-lucide="heart-handshake"></i> Atención cercana</span><span><i data-lucide="sparkles"></i> Favoritos de belleza</span><span><i data-lucide="gift"></i> Detalles para regalar</span></div></section>
+<section class="seccion contenedor" id="productos">
+<div class="encabezado-seccion"><div><span class="eyebrow">NUESTROS FAVORITOS</span><h2>Un toque de <em>magia</em></h2><p>Encuentra ese pequeño esencial que hace especial tu rutina.</p></div><span class="etiqueta-edicion">THE BEAUTY EDIT · 2026</span></div>
+<div class="herramientas-productos"><label class="buscador"><i data-lucide="search"></i><span class="solo-lectores">Buscar productos</span><input autocomplete="off" id="buscarProducto" placeholder="Busca un producto..." type="search"/></label><div aria-label="Filtrar productos" class="filtros" role="group"><button aria-pressed="true" class="filtro activo" data-categoria="todos" type="button">Todos</button><button aria-pressed="false" class="filtro" data-categoria="maquillaje" type="button">Maquillaje</button><button aria-pressed="false" class="filtro" data-categoria="cuidado" type="button">Cuidado facial</button><button aria-pressed="false" class="filtro" data-categoria="accesorios" type="button">Accesorios</button></div></div>
+<div class="productos" id="lista-productos"></div>
+<p class="sin-resultados" hidden="" id="sin-resultados">No encontramos productos con esa búsqueda. Prueba con otra palabra.</p>
+<aside aria-live="polite" class="resumen-carrito" hidden="" id="resumen-carrito"><div><i data-lucide="shopping-bag"></i><span><strong>Tu selección</strong><small id="detalle-carrito">Aún no hay productos.</small></span></div><strong id="total-carrito">$0 MXN</strong><button class="boton-vaciar" id="vaciar-carrito" type="button">Vaciar</button></aside><form class="pedido" hidden="" id="pedido"><h3>Finalizar pedido</h3><label>Nombre<input maxlength="150" name="nombre" required=""/></label><label>Teléfono<input maxlength="20" name="telefono" required=""/></label><label>Correo (opcional)<input maxlength="150" name="correo" type="email"/></label><label>Notas de entrega<textarea maxlength="500" name="notas"></textarea></label><button class="boton boton-oscuro">Enviar pedido</button><p id="resultado" role="status"></p></form>
+</section>
+<section class="banner-lifestyle"><div class="banner-contenido"><span class="eyebrow">UN MOMENTO SOLO PARA TI</span><h2>La belleza está en<br/><em>cómo te haces sentir.</em></h2><p>Tu rutina no tiene que ser perfecta; solo tiene que sentirse tuya.</p><a class="boton boton-claro" href="#productos">Encuentra tus favoritos <i data-lucide="arrow-up-right"></i></a></div></section>
+<section class="seccion contenedor" id="nosotros"><div class="nosotros-grid"><div class="nosotros-foto"><img alt="Productos de belleza cuidadosamente seleccionados" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen');this.remove()" src="https://i.pinimg.com/1200x/f5/62/f4/f562f45e2f34b929f8b9feb2834308d3.jpg"/><span class="nota-foto">Con cariño, para ti ♡</span></div><div class="nosotros-texto"><span class="eyebrow">HOLA, SOMOS LUNA BEAUTY</span><h2>Tu esencia es<br/><em>lo que más brilla.</em></h2><p>Luna Beauty es un pequeño negocio dedicado a productos de maquillaje, cuidado facial y accesorios para acompañarte en tus momentos cotidianos.</p><p>Creemos que la belleza no se trata de cambiar quién eres, sino de encontrar aquello que te hace sentir bien contigo misma. Por eso queremos ofrecerte una atención cercana y ayudarte a descubrir tus favoritos.</p><a class="enlace-sutil" href="#contacto">Nos encantará conocerte <i data-lucide="arrow-up-right"></i></a></div></div></section>
+<section class="servicios"><div class="contenedor"><div class="encabezado-seccion centrado"><span class="eyebrow">LO QUE ENCONTRARÁS</span><h2>Todo para tu <em>ritual</em></h2><p>Pequeños esenciales para cada versión de ti.</p></div><div class="tarjetas"><article class="tarjeta"><span class="icono-tarjeta"><i data-lucide="flower-2"></i></span><h3>Maquillaje</h3><p>Labiales, sombras y productos para jugar con tu estilo.</p></article><article class="tarjeta"><span class="icono-tarjeta"><i data-lucide="droplets"></i></span><h3>Cuidado facial</h3><p>Opciones para sumar un momento de cuidado a tu día.</p></article><article class="tarjeta"><span class="icono-tarjeta"><i data-lucide="brush"></i></span><h3>Accesorios</h3><p>Herramientas prácticas para completar tu rutina.</p></article></div></div></section>
+<section class="video-seccion contenedor"><div class="video-texto"><span class="eyebrow">PINK MOOD</span><h2>Un rinconcito<br/><em>de cosas bonitas.</em></h2><p>Inspiración rosa, detalles delicados y pequeños favoritos que alegran el tocador.</p><span class="video-caption">A little beauty moment ♡</span></div><div class="video-marco"><video controls="" loop="" muted="" playsinline="" poster="https://i.pinimg.com/736x/3f/13/0c/3f130c181f44833bd61f77434a6dba76.jpg" preload="metadata"><source src="video-belleza.mp4" type="video/mp4"/>Tu navegador no puede reproducir este video. Puedes actualizar tu navegador e intentarlo de nuevo.</video></div></section>
+<section class="contacto" id="contacto"><div class="contacto-interior"><span class="eyebrow">ESTAMOS PARA TI</span><h2>¿Hablamos de <em>belleza?</em></h2><p>¿Tienes dudas sobre un producto o quieres hacer un pedido? Escríbenos, nos encantará ayudarte.</p><div class="contacto-enlaces"><a class="boton boton-oscuro" href="mailto:contacto@lunabeauty.com"><i data-lucide="mail"></i> Enviar un correo</a><a class="boton boton-borde" href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank"><i data-lucide="instagram"></i> Visitar Instagram</a></div><small>Correo: contacto@lunabeauty.com</small></div></section>
+</main>
+<footer class="pie-pagina"><a class="marca marca-pie" href="#inicio"><span><strong>Luna Beauty</strong><small>BELLEZA QUE REFLEJA TU ESENCIA</small></span></a><p>Un recordatorio de que mereces sentirte bien. ♡</p><div class="pie-final"><span>© 2026 Luna Beauty. Todos los derechos reservados.</span><a href="#inicio">Volver arriba ↑</a><a href="/admin/">Administración</a></div></footer>
+<div aria-live="polite" class="aviso" id="aviso" role="status"></div>
+</body>
+</html>
